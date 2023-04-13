@@ -4,6 +4,8 @@
 
 [Beats da estória Cyber Quest (Google Docs)](https://docs.google.com/document/d/1LzcLYvub5Cm34qgfKX10eILSBFCngtU861ahoCKZISg/edit?usp=sharing)
 
+[Game Design Document - GDD (Google Docs)](https://docs.google.com/document/d/11yTwI4v50wf0_r1oOCkbGvOALwyyz52chh2JE8OI8xI/edit?usp=sharing)
+
 ## Informações Técnicas
 
 Versão da Unity usada:
